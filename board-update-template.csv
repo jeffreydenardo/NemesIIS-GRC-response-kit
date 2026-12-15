@@ -1,0 +1,12 @@
+response_step,what_it_proves,nist_csf_2_0,nist_800_53_rev5,pci_dss_4_0,sox_itgc_area
+Find every affected system,You know what you own and what is exposed,ID.AM-01; ID.AM-02,CM-8,12.5.1,IT operations / scoping
+Rate and prioritize the vulnerability,Risk-based priorities are set,ID.RA-01; ID.RA-08,RA-5,6.3.1,IT operations
+Patch and restart on time,Flaws are fixed within approved timelines,PR.PS-02,SI-2,6.3.3,Change management (emergency change)
+Verify the fix,Fixes are confirmed not assumed,ID.RA-01; DE.CM-09,RA-5,11.3.1,Change management
+Check for compromise,Exposure before patching was investigated,DE.CM-09; RS.AN-03,SI-4; IR-4,10.4.1; 12.10.1,Computer operations
+Rotate keys and credentials,Stolen secrets can no longer be used,PR.AA-01,IA-5; SC-12,8.6.3,Logical access
+Approve exceptions,Accepted risk has an owner and an end date,GV.RM-04; ID.RA-06,CA-5; RA-7,Appendix B (compensating controls),Change management
+Ask key vendors,Third-party exposure is known,GV.SC-07,SR-6,12.8.4,Vendor management (SOC reports)
+Protect backups,Recovery is possible if attacked,PR.DS-11,CP-9,12.10.1,Computer operations (backup)
+Respond to a compromise,Incidents are contained and reported,RS.MA-01; RS.CO-02,IR-4; IR-6,12.10.1,Computer operations
+Lessons learned,Gaps are fixed so it goes better next time,ID.IM-03,IR-4; PM-4,12.10.6,Monitoring of controls
