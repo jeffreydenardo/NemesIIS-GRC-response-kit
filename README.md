@@ -1,10 +1,10 @@
-# NemesIIS (CVE-2026-142748): Plain-English Briefing for GRC Leaders
+# NemesIIS (CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519): Plain-English Briefing for GRC Leaders
 
-*As of December 15, 2026. Facts move fast on active threats, so check the sources below for updates.*
+*As of December 17, 2026. Facts move fast on active threats, so check the sources below for updates.*
 
 ## The short version
 
-NemesIIS is a critical flaw in Microsoft's classic ASP.NET on .NET Framework, running on IIS web servers. An attacker can run their own code on an affected server with **one web request, without logging in**. Microsoft released a fix on **December 8, 2026**. Attacks began within about a day, and some ended in **ransomware**.
+NemesIIS is a critical flaw in Microsoft's classic ASP.NET on .NET Framework, running on IIS web servers. An attacker can run their own code on an affected server with **one web request, without logging in**. Microsoft released a fix on **December 8, 2026**. Attacks began within **hours**.
 
 **Patching is necessary but not enough.** Servers that were hit before patching may still have attacker access, and stolen keys still work after the patch.
 
@@ -27,6 +27,7 @@ NemesIIS is a critical flaw in Microsoft's classic ASP.NET on .NET Framework, ru
 - **Dec 9–11:** Many unrelated attacker groups use the same exploit, for cryptomining, credential theft, remote access tools and web shells.
 - **Dec 11:** Attackers start hiding commands in web request headers that IIS doesn't log by default.
 - **Since then:** Security researchers report ransomware incidents that started with NemesIIS. In one, about 22 hours passed from the first attack to encryption.
+- **Dec 17:** ⚠️ NemesIIS: ESET found 544K web-shell detections that survive patching, plus two more required patches (CVE-2026-145705 and CVE-2026-105519). Make sure your kit covers both before Monday. ESET doesn't mention ransomware, so check the source before you make that claim in a post.
 
 ## Why patching alone doesn't close it
 
